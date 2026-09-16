@@ -1,5 +1,7 @@
 # hello-pr-practice wiki
 
+[![test](https://github.com/cj6320cj-k/hello-pr-practice/actions/workflows/test.yml/badge.svg)](https://github.com/cj6320cj-k/hello-pr-practice/actions/workflows/test.yml)
+
 Welcome! This wiki accompanies the [hello-pr-practice](https://github.com/cj6320cj-k/hello-pr-practice)
 repository, a tiny sandbox for practicing the Git/GitHub pull request workflow.
 
