@@ -1,7 +1,7 @@
 ### hello-pr-practice
 
-[Home](Home)
-[Contributing](Contributing)
+- [Home](Home)
+- [Contributing](Contributing)
 
 **Repo**
 - [Code](https://github.com/cj6320cj-k/hello-pr-practice)
